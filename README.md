@@ -1,10 +1,8 @@
 # Hi 👋, I'm hiennek
 
-- 🔭 I'm currently working on **M5Manga and LMS360Hack**
+- 🔭 I'm currently working on **faac-slh-seed-recovery**
 
-- 🌱 I'm currently learning **C++ and JS**
-
-- 👯 I'm looking to collaborate on **LMS360Hack**
+- 🌱 I'm currently learning **C and C++**
 
 - 📫 How to reach me: **@hhiennek on Discord**
 
