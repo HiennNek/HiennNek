@@ -1,6 +1,6 @@
 # Hi 👋, I'm hiennek
 
-- 🔭 I'm currently working on [**Kiisu-MNTM**](https://github.com/HiennNek/kiisu-mntm)
+- 🔭 I'm currently working on [**Kiisu-MNTM**](https://github.com/HiennNek/kiisu-mntm) and [**Kiisu-UNLSHD**](https://github.com/HiennNek/kiisu-unlshd/)
 
 - 🌱 I'm currently learning **C and C++**
 
